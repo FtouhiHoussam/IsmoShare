@@ -1,0 +1,19 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# XAMPP / Local Server logs
+*.log
+error_log
+
+# Uploaded images (usually kept local)
+ISMOSHARE/photos/*
+!ISMOSHARE/photos/logo.png
+!ISMOSHARE/photos/logoapp.png
+!ISMOSHARE/photos/noprofile.png
+!ISMOSHARE/photos/pdp.png
+
+# Hidden files
+.env
+.htaccess (if contains sensitive info)
